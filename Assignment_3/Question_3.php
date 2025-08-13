@@ -1,4 +1,4 @@
-<?php function greet($name){
+ <?php function greet($name){
     echo "Hello ".$name;
 } 
-greet("vishaka")?>
+greet("vishaka");?>
